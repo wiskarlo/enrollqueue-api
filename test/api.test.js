@@ -15,6 +15,11 @@ test('findSubject returns null when the code does not exist', () => {
   assert.strictEqual(subject, null);
 });
 
+test('reserveSlot returns 409 conflict when subject has no slots left', () => {
+  const result = reserveSlot('ITS121P');
+  assert.strictEqual(result.status, 409);
+});
+
 // TODO (Part C): add a third test.
 // Reserving a slot in a subject that is already full must return status 409.
 // ITS121P has 0 slots. Use reserveSlot and check the status.
