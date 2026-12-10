@@ -1,3 +1,7 @@
+// api.js - the EnrollQueue subject data and the rules around it.
+// There is no server here on purpose. These are the functions your
+// API routes would call, and they are what the tests check.
+
 const SUBJECTS = [
   { code: 'ITS120P', title: 'Application Development', slots: 3 },
   { code: 'ITS121P', title: 'Information Assurance', slots: 0 },
